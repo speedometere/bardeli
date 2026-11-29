@@ -1,0 +1,11 @@
+{
+    "user" :[
+        {
+            "id": 1,
+            "name": "torchek",
+            "surname": "alkashavech",
+            "photo_url": "uralka",
+            "balance": "100000"
+        }
+    ]
+}
